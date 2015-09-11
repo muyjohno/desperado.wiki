@@ -13,7 +13,7 @@ It's very kind of you to ask. Use it! All feedback and bug reports are welcome.
 
 If you're a developer-type and don't mind getting your hands dirty, feel free to fork the repo, play around and implement fixes. Just submit a pull request into this repo and I'll take a look!
 
-If you're a designer-type, why not help me make it look a bit better? Create a theme for the app!
+If you're a designer-type, why not help me make it look a bit better? [Create a theme](https://github.com/muyjohno/desperado/wiki/Custom-themes) for the app!
 
 ## Why did you make it?
 Well, I love Netrunner, I run a league and I tend to use web development to solve all my problems. I also wanted an excuse to improve my Ruby on Rails!
