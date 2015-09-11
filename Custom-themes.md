@@ -19,3 +19,6 @@ Your styles should be applied!
 
 ## Contribute
 If you'd like others to have access to the theme, consider creating a pull-request to have it merged into the master repo!
+
+## What's SASS?
+It's great! It's a cleaner syntax for CSS. Learn more at http://sass-lang.com/guide
