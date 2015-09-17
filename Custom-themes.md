@@ -15,7 +15,15 @@ Then add your styles, making sure to only apply them to `body.[your_theme]`:
 body.my_new_theme
   color: red
 ```
-Your styles should be applied!
+You can use the simple "classic" theme as a starting example.
+
+## Add a name
+To give the theme a name that will appear in the league settings dropdown, add a line to the locale file in `locales/en.yml` and any other locales that may exist. The items in this YAML file are key/value pairs for text used around the app. Your key should be "theme_" and then your theme slug as it was defined in the `league.rb` enum and your value should be the text that you want to appear, e.g.:
+```
+en:
+  ...
+  theme_my_new_theme: "My New Theme"
+```
 
 ## Contribute
 If you'd like others to have access to the theme, consider creating a pull-request to have it merged into the master repo!
